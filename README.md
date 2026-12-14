@@ -25,7 +25,7 @@ class RohanKumarChaudhary {
   final String  location    = 'Nepal 🇳🇵';
   final String  experience  = '4+ years';
   final String  education   = 'BScCSIT — Nihareeka College (TU)';
-  final String  currently   = 'YenyaSoft Pvt. Ltd.';
+  final String  currently   = 'Open to Work';
   final String  devAccounts = 'Apple Developer + Google Play';
 
   final List<String> platforms = [
