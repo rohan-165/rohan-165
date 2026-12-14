@@ -21,7 +21,7 @@
 // about.dart
 
 class RohanKumarChaudhary {
-  final String  role        = 'Flutter · iOS · Mobile Developer';
+  final String  role        = 'Mobile Engineer | Flutter · Kotlin · Swift';
   final String  location    = 'Nepal 🇳🇵';
   final String  experience  = '4+ years';
   final String  education   = 'BScCSIT — Nihareeka College (TU)';
